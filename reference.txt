@@ -54,3 +54,7 @@ https://www.databricks.com/solutions/accelerators?industry=Financial%20Services
 Teradata to databricks migration
 
 https://medium.com/@kanerika/teradata-to-databricks-migration-a-practical-guide-for-2026-f740c1c60efc
+
+Migrating terradata workloads databricks lakehouse platform
+
+https://www.databricks.com/blog/2023/02/22/3ds-migrating-teradata-workloads-databricks-lakehouse-platform.html
