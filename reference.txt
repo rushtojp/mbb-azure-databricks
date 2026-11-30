@@ -50,3 +50,7 @@ https://learn.microsoft.com/en-us/training/modules/design-implement-data-modelin
 Databricks solution accelarators for financial services
 
 https://www.databricks.com/solutions/accelerators?industry=Financial%20Services
+
+Teradata to databricks migration
+
+https://medium.com/@kanerika/teradata-to-databricks-migration-a-practical-guide-for-2026-f740c1c60efc
