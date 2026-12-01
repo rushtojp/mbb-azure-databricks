@@ -70,3 +70,7 @@ https://www.databricks.com/solutions/accelerators?industry=Financial%20Services
 Project teams list
 
 https://share.zight.com/01a230e9-3d55-70f8-87d1-f2ba75c45db0
+
+Azure Data Factory with Azure Databricks
+
+https://learn.microsoft.com/en-us/azure/architecture/databases/architecture/azure-data-factory-on-azure-landing-zones-baseline
