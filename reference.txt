@@ -58,3 +58,7 @@ https://medium.com/@kanerika/teradata-to-databricks-migration-a-practical-guide-
 Migrating terradata workloads databricks lakehouse platform
 
 https://www.databricks.com/blog/2023/02/22/3ds-migrating-teradata-workloads-databricks-lakehouse-platform.html
+
+Databricks reference architectures
+
+https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/reference?source=recommendations
