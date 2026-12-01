@@ -66,3 +66,7 @@ https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/refere
 Databricks solution accelarators for financial services
 
 https://www.databricks.com/solutions/accelerators?industry=Financial%20Services
+
+Project teams list
+
+https://share.zight.com/01a230e9-3d55-70f8-87d1-f2ba75c45db0
