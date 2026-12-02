@@ -78,3 +78,7 @@ https://learn.microsoft.com/en-us/azure/architecture/databases/architecture/azur
 Azure databricks spark architecture
 
 https://learn.microsoft.com/en-us/training/modules/use-apache-spark-azure-databricks/02-understand-spark
+
+Enterprise skilling initiative from microsoft 
+
+https://esi.microsoft.com/
