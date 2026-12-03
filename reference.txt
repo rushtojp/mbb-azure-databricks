@@ -82,3 +82,7 @@ https://learn.microsoft.com/en-us/training/modules/use-apache-spark-azure-databr
 Enterprise skilling initiative from microsoft 
 
 https://esi.microsoft.com/
+
+Notebooks - best practices
+
+https://learn.microsoft.com/en-us/azure/databricks/notebooks/best-practices
