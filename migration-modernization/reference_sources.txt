@@ -1,3 +1,7 @@
 Migrating on premise data pipelines to azure cloud
 
 https://medium.com/@amlaninfinity/migrating-an-on-premise-data-pipeline-to-azure-cloud-a-comprehensive-outline-d4bce952f411
+
+Hadoop Migration to Databricks
+
+https://vimeo.com/502334784/a00258a261?fl=pl&fe=vl
