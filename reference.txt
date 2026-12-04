@@ -90,3 +90,5 @@ https://learn.microsoft.com/en-us/azure/databricks/notebooks/best-practices
 Datasets - resources
 
 https://share.google/mP4ZBc7QD4oQBAAHq
+
+Banking data reference - https://www.openbankingtracker.com/open-banking-datasets
