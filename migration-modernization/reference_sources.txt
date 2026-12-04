@@ -1,1 +1,3 @@
+Migrating on premise data pipelines to azure cloud
 
+https://medium.com/@amlaninfinity/migrating-an-on-premise-data-pipeline-to-azure-cloud-a-comprehensive-outline-d4bce952f411
