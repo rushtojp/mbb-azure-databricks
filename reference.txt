@@ -35,6 +35,10 @@ Machine learning operations in azure databricks
 
 https://learn.microsoft.com/en-us/training/paths/build-operate-machine-learning-solutions-azure-databricks/
 
+Databricks mlops workshop
+
+https://github.com/microsoft/databricks-mlops-workshop
+
 Azure databricks success stories in financial services
 
 https://www.microsoft.com/en-in/customers/search?filters=industry%3Afinancial-services&q=azure+databricks
@@ -92,3 +96,5 @@ Datasets - resources
 https://share.google/mP4ZBc7QD4oQBAAHq
 
 Banking data reference - https://www.openbankingtracker.com/open-banking-datasets
+
+
