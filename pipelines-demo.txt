@@ -1,1 +1,17 @@
 
+https://www.databricks.com/resources/demos/tutorials/lakehouse-platform/lakeflow-declarative-pipeline
+
+MLOps end to end pipeline
+https://www.databricks.com/resources/demos/tutorials/data-science-and-ai/mlops-end-to-end-pipeline
+
+Build an ETL pipeline with Lakeflow pipelines
+https://docs.databricks.com/aws/en/getting-started/data-pipeline-get-started
+
+Install a sample ETL pipeline with dbdemos
+https://docs.databricks.com/aws/en/getting-started/starter-journey/build-first-pipeline/hands-on-lab
+
+AI/BI Sales pipeline
+https://www.databricks.com/resources/demos/tutorials/aibi-sales-pipeline-overview
+
+Build an ETL pipeline with Apache Spark on the Databricks platform
+https://learn.microsoft.com/en-us/azure/databricks/getting-started/etl-quick-start
